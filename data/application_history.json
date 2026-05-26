@@ -1,0 +1,40 @@
+[
+  {
+    "applicant_id": "APP002",
+    "case_id": "LOAN-20260526-5444333D",
+    "timestamp": "2026-05-26 08:36:49.853310",
+    "classification": "Requires Manual Review",
+    "risk_score": 57.0,
+    "confidence_level": 72.0,
+    "loan_amount": 35000.0,
+    "credit_score": 620,
+    "income": 42000.0,
+    "explanation": "This application sits in a clear borderline zone: none of the hard rejection triggers are breached (risk score <60, credit score \u2265600, DTI <50%, no anomalies), yet it fails every approval threshold, most notably on credit score and risk score. The most concerning factor requiring human judgment is the 100% prior default rate (1 default on 1 previous loan), which is a material derogatory mark not fully captured by the automated score alone. A manual underwriter should assess the circumstances of the prior default, verify contract income sustainability, and determine whether compensating factors \u2014 such as a co-signer, reduced loan amount, or collateral \u2014 could mitigate the elevated risk before a final credit decision is rendered.",
+    "key_decision_factors": [
+      "Risk score 57.0 is borderline \u2014 below hard rejection threshold of 60 but far above approval ceiling of 35",
+      "Credit score 620 falls short of the 650 minimum required for approval",
+      "Prior default on sole previous loan signals elevated repayment risk",
+      "Contract employment with income stability score of 45/100 introduces income continuity uncertainty",
+      "DTI of 39.9% is acceptable but leaves limited buffer given unstable income source"
+    ]
+  },
+  {
+    "applicant_id": "APP001",
+    "case_id": "LOAN-20260526-E139F509",
+    "timestamp": "2026-05-26 08:36:24.383882",
+    "classification": "Approved",
+    "risk_score": 20.0,
+    "confidence_level": 95.0,
+    "loan_amount": 25000.0,
+    "credit_score": 740,
+    "income": 85000.0,
+    "explanation": "This applicant presents a strong, low-risk profile across every evaluated dimension: an excellent credit score, a minimal debt-to-income ratio, a decade of clean credit history, and a computed risk score of 20 that falls well within approval parameters. No anomalies were flagged and all four approval criteria are decisively satisfied. The requested loan amount of $25,000 is proportionate to the applicant's $85,000 annual income, further reinforcing confidence in repayment capacity.",
+    "key_decision_factors": [
+      "Credit score of 740 comfortably exceeds 650 minimum threshold",
+      "DTI of 11.8% is well below the 45% ceiling",
+      "Overall risk score of 20/100 is far below the 35-point approval cutoff",
+      "10-year credit history with zero defaults demonstrates strong repayment reliability",
+      "High income stability (90/100) and low employment risk support salaried repayment capacity"
+    ]
+  }
+]

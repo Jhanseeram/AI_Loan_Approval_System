@@ -1,0 +1,10 @@
+[theme]
+# Primary theme: "light" or "dark"
+base = "dark"
+
+# Custom colors for dark mode (optional)
+primaryColor = "#10B981"
+backgroundColor = "#0F172A"
+secondaryBackgroundColor = "#1E293B"
+textColor = "#F1F5F9"
+font = "sans serif"
